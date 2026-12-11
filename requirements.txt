@@ -1,0 +1,14 @@
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9
+pydantic>=2.6
+langchain-core>=0.3
+langchain-google-genai>=2.0
+langchain-chroma>=0.1.4
+langchain-text-splitters>=0.3
+chromadb>=0.5
+matplotlib>=3.8
+streamlit>=1.35
+pandas>=2.0
+requests>=2.31
+duckduckgo-search>=6.0
